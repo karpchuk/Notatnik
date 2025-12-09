@@ -1,0 +1,6 @@
+@Notatnik1_HostAddress = http://localhost:5084
+
+GET {{Notatnik1_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
