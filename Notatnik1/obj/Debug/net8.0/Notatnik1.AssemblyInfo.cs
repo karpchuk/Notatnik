@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Notatnik1")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+59d4339830bc8953bc2bb50212e2906984982486")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+bd4afde5e803fef97a74cc13d41da99c88666cfc")]
 [assembly: System.Reflection.AssemblyProductAttribute("Notatnik1")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Notatnik1")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
